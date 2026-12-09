@@ -1,6 +1,6 @@
 # Análise e Previsão do IPCA: TimesFM 3.0 vs. SARIMA/SARIMAX
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/analise-ipca-colab/blob/main/analise_ipca.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iminthedetails/analise-ipca-colab/blob/main/analise_ipca.ipynb)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 
