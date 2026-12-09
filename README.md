@@ -26,3 +26,4 @@ Para evitar vazamento de dados (*data leakage*), o conjunto de teste é fixo nos
 
 - **Baseline Sazonal:** repete os valores registrados exatamente 12 meses antes do corte.
 - **SARIMA / SARIMAX:** especificação `(1, 0, 1) x (1, 1, 1, 12)` via `statsmodels` (`d=0` por ser
+- ![Benchmark IPCA 20 anos](benchmark_ipca_20anos.png)
